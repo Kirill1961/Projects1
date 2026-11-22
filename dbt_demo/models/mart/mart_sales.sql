@@ -1,3 +1,9 @@
+/*
+mart_sales
+Расчёт revenue
+Джойн dim_product и  fact_sales
+*/
+
 select
     date,
     f.order_id,

@@ -35,4 +35,4 @@ models:
         description: "количество в заказе"
         data_tests:
           - not_null
-          - unique
+
