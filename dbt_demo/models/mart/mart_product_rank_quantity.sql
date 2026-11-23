@@ -14,7 +14,6 @@ from
         sum(quantity) as qnt_product
     from {{ ref ("mart_sales") }}
     group by store, product
-{#    order by store#}
     )
 order by store
 {#QUALIFY#}

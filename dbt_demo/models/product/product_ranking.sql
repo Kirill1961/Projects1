@@ -1,5 +1,6 @@
 /*
- product_ranking
+product_ranking
+Таблица для metabase юзера
 Берём готовую таблицу для product из mart_product_rank_quantity
  */
 select
