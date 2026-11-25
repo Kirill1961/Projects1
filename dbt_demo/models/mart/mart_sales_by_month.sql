@@ -10,5 +10,5 @@ select
     sum(revenue)
 from {{ ref ("mart_sales") }}
 group by strftime(date, '%Y-%m'), store
-having sum(revenue) > 100000
+having sum(revenue) > 10000
 order by dt
