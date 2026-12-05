@@ -1,5 +1,5 @@
 /*
-mart_product_rank_quantity
+ mart_product_rank_quantity
 Самая продающаяся Позиция для магазинов А, В, С
 */
 select
